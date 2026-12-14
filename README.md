@@ -2,8 +2,9 @@
 
 **SolBrief Studio** is an original **Analytics, Data & Media** publishing desk built for the Solana ecosystem. Powered by a live server-side **CoinGecko API** Solana ecosystem scanner and **Solana Devnet** cryptographic timestamping, SolBrief answers the core question behind high-signal crypto journalism: *"Is the insight original and accurate, and would people share it?"*
 
-- **Live Demo URL**: [Pending Netlify Deploy]
-- **Demo Video**: [Pending YouTube Upload]
+- **Live Demo URL**: https://solbrief-media-solana.netlify.app
+- **Demo Video (2K HD)**: https://youtu.be/rSurrjgQK48
+- **GitHub Repository**: https://github.com/feijiedeai/solbrief-media-solana
 - **Track**: Analytics, Data & Media (Solana + CoinGecko API)
 - **Network**: Solana Devnet (`ComputeBudgetProgram` + `SPL Memo v1` Proof-of-Call Registry)
 - **Media Outputs**: Native `1200×675` HD PNG Research Cards (HTML5 Canvas 2D), Formatted Markdown Newsletter Briefs, Structured Thesis JSON & Solana Wire Inspector
