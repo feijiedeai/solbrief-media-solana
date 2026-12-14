@@ -19,7 +19,7 @@ SCENES = [
             "Welcome to SolBrief Studio — a real-time analytics and media desk for Solana, "
             "powered by live CoinGecko data and Solana Devnet. "
             "Our Sector Rotation Strip tracks volume share, turnover, and cap-weighted momentum across "
-            "DeFi, Infrastructure, DePIN and A-I, and Consumer and Meme to pinpoint capital rotation."
+            "DeFi, Infrastructure, D-Pin and A-I, and Consumer and Meme to pinpoint capital rotation."
         ),
     },
     {
@@ -36,7 +36,7 @@ SCENES = [
         "text": (
             "Click any token, and Research Card Studio draws a twelve-hundred by six-seventy-five "
             "poster live on HTML5 canvas with a seven-day gradient sparkline, high-low markers, and three gauges. "
-            "Toggle your thesis stance, edit the desk note, export the PNG card, or copy a Markdown brief."
+            "Toggle your thesis stance, edit the desk note, export the PNG card, or copy the Markdown brief."
         ),
     },
     {

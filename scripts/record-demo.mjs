@@ -334,15 +334,25 @@ async function run() {
     await glideAndClick(page, '[data-testid="bias-bullish"]', 550);
     await page.waitForTimeout(1200);
 
+    const TARGET_DESK_NOTE =
+      "Abnormal long-tail turnover breakout confirmed — tracking continuation above 7d midpoint.";
+    const noteInput = page.locator('[data-testid="analyst-note-input"]');
     await glideAndClick(page, '[data-testid="analyst-note-input"]', 550);
-    await page.locator('[data-testid="analyst-note-input"]').fill("");
-    await page
-      .locator('[data-testid="analyst-note-input"]')
-      .type(
-        "Abnormal long-tail turnover breakout confirmed — tracking continuation above 7d midpoint.",
-        { delay: 24 }
+    await noteInput.fill("");
+    const words = TARGET_DESK_NOTE.split(" ");
+    let builtNote = "";
+    for (let i = 0; i < words.length; i++) {
+      builtNote = i === 0 ? words[i] : `${builtNote} ${words[i]}`;
+      await noteInput.fill(builtNote);
+      await page.waitForTimeout(160);
+    }
+    const verifiedNote = await noteInput.inputValue();
+    if (verifiedNote !== TARGET_DESK_NOTE) {
+      throw new Error(
+        `DESK CALL spacing mismatch! expected=${JSON.stringify(TARGET_DESK_NOTE)} got=${JSON.stringify(verifiedNote)}`
       );
-    await page.waitForTimeout(1200);
+    }
+    await page.waitForTimeout(900);
 
     await glideAndClick(page, '[data-testid="btn-download-png"]', 580);
     await page.waitForTimeout(1700);

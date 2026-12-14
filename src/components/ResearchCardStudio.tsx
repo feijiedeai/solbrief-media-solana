@@ -226,6 +226,9 @@ export function ResearchCardStudio({
           value={analystNote}
           maxLength={140}
           onChange={(e) => onChangeAnalystNote(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === " ") e.stopPropagation();
+          }}
           placeholder="Add a concise 1-line analyst takeaway rendered live onto the PNG poster..."
           className="flex-1 rounded-lg border border-indigo-500/30 bg-[#090D20] px-2.5 py-1.5 text-[11.5px] text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
         />
