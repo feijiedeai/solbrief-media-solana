@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #080b1a;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 12% 0%, rgba(99, 102, 241, 0.16), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 88% 4%, rgba(56, 189, 248, 0.12), transparent 60%),
+    radial-gradient(ellipse 40% 35% at 50% 100%, rgba(236, 72, 153, 0.08), transparent 70%);
+  overflow-x: hidden;
+}
+
+/* Custom sleek editorial scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 20, 43, 0.65);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.42);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.65);
+}
+
+/* Override wallet-adapter button cleanly for h-14 newsroom topbar */
+.solbrief-wallet-wrap .wallet-adapter-button {
+  height: 34px !important;
+  line-height: 34px !important;
+  padding: 0 12px !important;
+  border-radius: 8px !important;
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%) !important;
+  border: 1px solid rgba(129, 140, 248, 0.55) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+  font-family: var(--font-jakarta), system-ui, sans-serif !important;
+}
+
+.solbrief-wallet-wrap .wallet-adapter-button:hover {
+  background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%) !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: #0f142b !important;
+  border: 1px solid rgba(99, 102, 241, 0.35) !important;
+  border-radius: 16px !important;
+}
